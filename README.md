@@ -13,7 +13,7 @@ This system is **not a replacement for clinical diagnosis or medical imaging** a
 1. Janani
 2. Lathiga
 3. Madeshwaran
-4. Tharun
+4. Dharun
 5. Vedhashri
 
 ## Usage and License
